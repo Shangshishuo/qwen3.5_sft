@@ -1,0 +1,16 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Collecting qwen_vl_utils
+  Downloading https://mirrors.aliyun.com/pypi/packages/c4/43/80f67e0336cb2fc725f8e06f7fe35c1d0fe946f4d2b8b2175e797e07349e/qwen_vl_utils-0.0.14-py3-none-any.whl (8.1 kB)
+Collecting av (from qwen_vl_utils)
+  Downloading https://mirrors.aliyun.com/pypi/packages/3a/b8/6c5795bf1f05f45c5261f8bce6154e0e5e86b158a6676650ddd77c28805e/av-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl (40.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.3/40.3 MB 25.9 MB/s  0:00:01
+Requirement already satisfied: packaging in /root/autodl-tmp/miniconda3/envs/swift/lib/python3.10/site-packages (from qwen_vl_utils) (25.0)
+Requirement already satisfied: pillow in /root/autodl-tmp/miniconda3/envs/swift/lib/python3.10/site-packages (from qwen_vl_utils) (11.3.0)
+Requirement already satisfied: requests in /root/autodl-tmp/miniconda3/envs/swift/lib/python3.10/site-packages (from qwen_vl_utils) (2.32.5)
+Requirement already satisfied: charset_normalizer<4,>=2 in /root/autodl-tmp/miniconda3/envs/swift/lib/python3.10/site-packages (from requests->qwen_vl_utils) (3.4.5)
+Requirement already satisfied: idna<4,>=2.5 in /root/autodl-tmp/miniconda3/envs/swift/lib/python3.10/site-packages (from requests->qwen_vl_utils) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /root/autodl-tmp/miniconda3/envs/swift/lib/python3.10/site-packages (from requests->qwen_vl_utils) (2.6.3)
+Requirement already satisfied: certifi>=2017.4.17 in /root/autodl-tmp/miniconda3/envs/swift/lib/python3.10/site-packages (from requests->qwen_vl_utils) (2026.2.25)
+Installing collected packages: av, qwen_vl_utils
+
+Successfully installed av-16.1.0 qwen_vl_utils-0.0.14
